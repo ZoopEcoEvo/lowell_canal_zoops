@@ -20,3 +20,4 @@ id,date,time,site,site_code,sample_code,replicates,sample_type,volume_sampled_l,
 20261118154719-2ni0gy,2026-11-18,10:46,Western Canal,WS,,0,Plankton net,,64,MCS,,,,,,,,Canal drained,2026/WS_2026-11-18_1046_1.jpg,2026-11-18T15:47:19.519Z
 20261118160204-4be1qo,2026-11-18,10:54,Northern Canal,NR,2647,1,Plankton net,,240,MCS,Sunny,8.3,411,,Still,Slightly turbid,Low,Water level is lower than in past weeks; did a horizontal tow instead of vertical,2026/NR_2647_2026-11-18_1054_1.jpg,2026-11-18T16:02:04.373Z
 20261202162326-b53aza,2026-12-02,11:20,Pawtucket Canal,PW,2649,1,Plankton net,,240,MCS/JP,"Sunny, but cooler",6.3,248,,Slow,Slightly turbid,Low,Canal recently re-filled after being emptied,2026/PW_2649_2026-12-02_1120_1.jpg,2026-12-02T16:23:26.645Z
+20261202163227-i47277,2026-12-02,11:31,Western Canal,WS,,0,Plankton net,,240,MCS/JP,"Sunny, but cooler",,,,Still,,,No samples taken - water level too low,2026/WS_2026-12-02_1131_1.jpg,2026-12-02T16:32:27.931Z
